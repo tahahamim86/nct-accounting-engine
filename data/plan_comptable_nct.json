@@ -1,0 +1,2942 @@
+[
+  {
+    "code": "10",
+    "intitule": "Capital",
+    "classe": 1
+  },
+  {
+    "code": "101",
+    "intitule": "Capital social",
+    "classe": 1
+  },
+  {
+    "code": "1011",
+    "intitule": "Capital souscrit - non appelé",
+    "classe": 1
+  },
+  {
+    "code": "1012",
+    "intitule": "Capital souscrit - appelé, non versé",
+    "classe": 1
+  },
+  {
+    "code": "1013",
+    "intitule": "Capital souscrit - appelé, versé",
+    "classe": 1
+  },
+  {
+    "code": "10131",
+    "intitule": "Capital non amorti",
+    "classe": 1
+  },
+  {
+    "code": "10132",
+    "intitule": "Capital amorti",
+    "classe": 1
+  },
+  {
+    "code": "1018",
+    "intitule": "Capital souscrit soumis à une réglementation particulière",
+    "classe": 1
+  },
+  {
+    "code": "105",
+    "intitule": "Fonds de dotation",
+    "classe": 1
+  },
+  {
+    "code": "108",
+    "intitule": "Compte de l'exploitant",
+    "classe": 1
+  },
+  {
+    "code": "109",
+    "intitule": "Actionnaires, capital souscrit - non appelé",
+    "classe": 1
+  },
+  {
+    "code": "11",
+    "intitule": "Réserves et primes liées au capital",
+    "classe": 1
+  },
+  {
+    "code": "111",
+    "intitule": "Réserve légale",
+    "classe": 1
+  },
+  {
+    "code": "112",
+    "intitule": "Réserves statutaires",
+    "classe": 1
+  },
+  {
+    "code": "117",
+    "intitule": "Primes liées au capital",
+    "classe": 1
+  },
+  {
+    "code": "1171",
+    "intitule": "Primes d'émission",
+    "classe": 1
+  },
+  {
+    "code": "1172",
+    "intitule": "Primes de fusion",
+    "classe": 1
+  },
+  {
+    "code": "1173",
+    "intitule": "Primes d'apport",
+    "classe": 1
+  },
+  {
+    "code": "1174",
+    "intitule": "Primes de conversion d'obligation",
+    "classe": 1
+  },
+  {
+    "code": "1178",
+    "intitule": "Autres compléments d'apport",
+    "classe": 1
+  },
+  {
+    "code": "118",
+    "intitule": "Autres réserves",
+    "classe": 1
+  },
+  {
+    "code": "1181",
+    "intitule": "Réserves pour fonds social",
+    "classe": 1
+  },
+  {
+    "code": "119",
+    "intitule": "Avoirs des actionnaires",
+    "classe": 1
+  },
+  {
+    "code": "12",
+    "intitule": "Résultats reportés",
+    "classe": 1
+  },
+  {
+    "code": "121",
+    "intitule": "Résultats reportés",
+    "classe": 1
+  },
+  {
+    "code": "128",
+    "intitule": "Modifications comptables affectant les résultats reportés",
+    "classe": 1
+  },
+  {
+    "code": "13",
+    "intitule": "Résultat de l'exercice",
+    "classe": 1
+  },
+  {
+    "code": "131",
+    "intitule": "Résultat bénéficiaire",
+    "classe": 1
+  },
+  {
+    "code": "135",
+    "intitule": "Résultat déficitaire",
+    "classe": 1
+  },
+  {
+    "code": "14",
+    "intitule": "Autres capitaux propres",
+    "classe": 1
+  },
+  {
+    "code": "141",
+    "intitule": "Titres soumis à des réglementations particulières",
+    "classe": 1
+  },
+  {
+    "code": "142",
+    "intitule": "Réserves réglementées & réserves soumises à un régime fiscal particulier",
+    "classe": 1
+  },
+  {
+    "code": "1421",
+    "intitule": "Réserves indisponibles",
+    "classe": 1
+  },
+  {
+    "code": "143",
+    "intitule": "Amortissements dérogatoires",
+    "classe": 1
+  },
+  {
+    "code": "144",
+    "intitule": "Réserve spéciale de réévaluation",
+    "classe": 1
+  },
+  {
+    "code": "145",
+    "intitule": "Subventions d'investissement",
+    "classe": 1
+  },
+  {
+    "code": "1451",
+    "intitule": "Subventions d'investissement",
+    "classe": 1
+  },
+  {
+    "code": "1458",
+    "intitule": "Autres subventions d'investissement",
+    "classe": 1
+  },
+  {
+    "code": "1459",
+    "intitule": "Subventions d'investissement inscrites aux comptes de résultat",
+    "classe": 1
+  },
+  {
+    "code": "147",
+    "intitule": "Compte du concédant",
+    "classe": 1
+  },
+  {
+    "code": "15",
+    "intitule": "Provisions pour risques & charges",
+    "classe": 1
+  },
+  {
+    "code": "151",
+    "intitule": "Provisions pour risques",
+    "classe": 1
+  },
+  {
+    "code": "1511",
+    "intitule": "Provisions pour litiges",
+    "classe": 1
+  },
+  {
+    "code": "1512",
+    "intitule": "Provisions pour garanties données aux clients",
+    "classe": 1
+  },
+  {
+    "code": "1513",
+    "intitule": "Provisions pour pertes sur marchés à achèvement futur",
+    "classe": 1
+  },
+  {
+    "code": "1514",
+    "intitule": "Provisions pour amendes & pénalités",
+    "classe": 1
+  },
+  {
+    "code": "1515",
+    "intitule": "Provisions pour pertes de change",
+    "classe": 1
+  },
+  {
+    "code": "1518",
+    "intitule": "Autres provisions pour risques",
+    "classe": 1
+  },
+  {
+    "code": "152",
+    "intitule": "Provisions pour charges à répartir sur plusieurs exercices",
+    "classe": 1
+  },
+  {
+    "code": "1522",
+    "intitule": "Provisions pour grosses réparations",
+    "classe": 1
+  },
+  {
+    "code": "153",
+    "intitule": "Provisions pour retraites et obligations similaires",
+    "classe": 1
+  },
+  {
+    "code": "154",
+    "intitule": "Provisions d'origine réglementaire",
+    "classe": 1
+  },
+  {
+    "code": "155",
+    "intitule": "Provisions pour impôts",
+    "classe": 1
+  },
+  {
+    "code": "156",
+    "intitule": "Provisions pour renouvellement des immobilisations",
+    "classe": 1
+  },
+  {
+    "code": "157",
+    "intitule": "Provisions pour amortissement",
+    "classe": 1
+  },
+  {
+    "code": "158",
+    "intitule": "Autres provisions pour charges",
+    "classe": 1
+  },
+  {
+    "code": "16",
+    "intitule": "Emprunts & dettes assimilées",
+    "classe": 1
+  },
+  {
+    "code": "161",
+    "intitule": "Emprunts obligataires (assorties de sûretés)",
+    "classe": 1
+  },
+  {
+    "code": "1611",
+    "intitule": "Emprunts obligataires convertibles en actions",
+    "classe": 1
+  },
+  {
+    "code": "1618",
+    "intitule": "Autres emprunts obligataires",
+    "classe": 1
+  },
+  {
+    "code": "162",
+    "intitule": "Emprunts auprès des établissements financiers (assorties de sûretés)",
+    "classe": 1
+  },
+  {
+    "code": "1621",
+    "intitule": "Emprunts bancaires",
+    "classe": 1
+  },
+  {
+    "code": "1626",
+    "intitule": "Refinancements acquis",
+    "classe": 1
+  },
+  {
+    "code": "163",
+    "intitule": "Emprunts auprès d'autres établissements financiers (assorties de sûretés)",
+    "classe": 1
+  },
+  {
+    "code": "164",
+    "intitule": "Emprunts et dettes assorties de conditions particulières",
+    "classe": 1
+  },
+  {
+    "code": "1641",
+    "intitule": "Avances bloquées pour augmentation du capital",
+    "classe": 1
+  },
+  {
+    "code": "1642",
+    "intitule": "Avances reçues et comptes courants des associés bloqués",
+    "classe": 1
+  },
+  {
+    "code": "1644",
+    "intitule": "Avances conditionnées de l'Etat & organismes internationaux",
+    "classe": 1
+  },
+  {
+    "code": "165",
+    "intitule": "Emprunts non assorties de sûretés (à subdiviser selon l'ordre des comptes des emprunts)",
+    "classe": 1
+  },
+  {
+    "code": "166",
+    "intitule": "Dettes rattachées à des participations",
+    "classe": 1
+  },
+  {
+    "code": "1661",
+    "intitule": "Dettes rattachées à des participations (groupe)",
+    "classe": 1
+  },
+  {
+    "code": "1662",
+    "intitule": "Dettes rattachées à des participations (hors groupe)",
+    "classe": 1
+  },
+  {
+    "code": "1663",
+    "intitule": "Dettes rattachées à des sociétés en participation",
+    "classe": 1
+  },
+  {
+    "code": "167",
+    "intitule": "Dépôts & cautionnements reçus",
+    "classe": 1
+  },
+  {
+    "code": "168",
+    "intitule": "Autres emprunts et dettes",
+    "classe": 1
+  },
+  {
+    "code": "1681",
+    "intitule": "Autres emprunts",
+    "classe": 1
+  },
+  {
+    "code": "1685",
+    "intitule": "Crédit fournisseurs d'immobilisations",
+    "classe": 1
+  },
+  {
+    "code": "1688",
+    "intitule": "Autres dettes non courantes",
+    "classe": 1
+  },
+  {
+    "code": "17",
+    "intitule": "Comptes de liaison des établissements & succursales",
+    "classe": 1
+  },
+  {
+    "code": "171",
+    "intitule": "Comptes des liaison des établissements",
+    "classe": 1
+  },
+  {
+    "code": "176",
+    "intitule": "Biens & prestations de services échangés entre établissements (charges)",
+    "classe": 1
+  },
+  {
+    "code": "177",
+    "intitule": "Biens & prestations de services échangés entre établissements (produits)",
+    "classe": 1
+  },
+  {
+    "code": "18",
+    "intitule": "Autres Passifs non courants",
+    "classe": 1
+  },
+  {
+    "code": "185",
+    "intitule": "Écarts de conversion",
+    "classe": 1
+  },
+  {
+    "code": "188",
+    "intitule": "Autres",
+    "classe": 1
+  },
+  {
+    "code": "2000",
+    "intitule": "Nomenclature des comptes Liste des comptes Classe 1 Comptes de capitaux propres et passifs non courants 10",
+    "classe": 2
+  },
+  {
+    "code": "21",
+    "intitule": "Immobilisations incorporelles",
+    "classe": 2
+  },
+  {
+    "code": "211",
+    "intitule": "Investissements de recherche & de développement",
+    "classe": 2
+  },
+  {
+    "code": "212",
+    "intitule": "Concessions de marques, brevets, licences, marques, procédés & valeurs similaires",
+    "classe": 2
+  },
+  {
+    "code": "213",
+    "intitule": "Logiciels",
+    "classe": 2
+  },
+  {
+    "code": "214",
+    "intitule": "Fonds commercial",
+    "classe": 2
+  },
+  {
+    "code": "216",
+    "intitule": "Droit au bail",
+    "classe": 2
+  },
+  {
+    "code": "218",
+    "intitule": "Autres immobilisations incorporelles",
+    "classe": 2
+  },
+  {
+    "code": "22",
+    "intitule": "Immobilisations corporelles",
+    "classe": 2
+  },
+  {
+    "code": "221",
+    "intitule": "Terrains",
+    "classe": 2
+  },
+  {
+    "code": "2213",
+    "intitule": "Terrains nus",
+    "classe": 2
+  },
+  {
+    "code": "2214",
+    "intitule": "Terrains aménagés",
+    "classe": 2
+  },
+  {
+    "code": "2215",
+    "intitule": "Terrains bâtis",
+    "classe": 2
+  },
+  {
+    "code": "2216",
+    "intitule": "Agencements & aménagements des terrains",
+    "classe": 2
+  },
+  {
+    "code": "222",
+    "intitule": "Constructions",
+    "classe": 2
+  },
+  {
+    "code": "2221",
+    "intitule": "Bâtiments",
+    "classe": 2
+  },
+  {
+    "code": "2225",
+    "intitule": "Installations générales, agencements & aménagements des constructions",
+    "classe": 2
+  },
+  {
+    "code": "2226",
+    "intitule": "Ouvrages d'infrastructure",
+    "classe": 2
+  },
+  {
+    "code": "2227",
+    "intitule": "Constructions sur sol d'autrui",
+    "classe": 2
+  },
+  {
+    "code": "223",
+    "intitule": "Installations techniques, matériel et outillage industriels",
+    "classe": 2
+  },
+  {
+    "code": "2231",
+    "intitule": "Installations techniques",
+    "classe": 2
+  },
+  {
+    "code": "2234",
+    "intitule": "Matériel industriel",
+    "classe": 2
+  },
+  {
+    "code": "2235",
+    "intitule": "Outillage industriel",
+    "classe": 2
+  },
+  {
+    "code": "2237",
+    "intitule": "Agencements & aménagements du matériel & outillage industriels",
+    "classe": 2
+  },
+  {
+    "code": "224",
+    "intitule": "Matériel de transport 2241",
+    "classe": 2
+  },
+  {
+    "code": "2244",
+    "intitule": "Matériel de transport de personnes",
+    "classe": 2
+  },
+  {
+    "code": "228",
+    "intitule": "Autres immobilisations corporelles",
+    "classe": 2
+  },
+  {
+    "code": "2281",
+    "intitule": "Installations générales, agencements et aménagements divers",
+    "classe": 2
+  },
+  {
+    "code": "2282",
+    "intitule": "Équipement de bureau",
+    "classe": 2
+  },
+  {
+    "code": "2286",
+    "intitule": "Emballages récupérables identifiables",
+    "classe": 2
+  },
+  {
+    "code": "23",
+    "intitule": "Immobilisations en cours",
+    "classe": 2
+  },
+  {
+    "code": "231",
+    "intitule": "Immobilisations incorporelles en cours",
+    "classe": 2
+  },
+  {
+    "code": "232",
+    "intitule": "Immobilisations corporelles en cours",
+    "classe": 2
+  },
+  {
+    "code": "237",
+    "intitule": "Avances & acomptes versés sur immobilisations incorporelles",
+    "classe": 2
+  },
+  {
+    "code": "238",
+    "intitule": "Avances & acomptes versés sur commandes d'immobilisations corporelles",
+    "classe": 2
+  },
+  {
+    "code": "24",
+    "intitule": "Immobilisations à statut juridique particulier",
+    "classe": 2
+  },
+  {
+    "code": "25",
+    "intitule": "Participations & créances liées à des participations",
+    "classe": 2
+  },
+  {
+    "code": "251",
+    "intitule": "Titres de participation",
+    "classe": 2
+  },
+  {
+    "code": "2511",
+    "intitule": "Actions",
+    "classe": 2
+  },
+  {
+    "code": "2518",
+    "intitule": "Autres titres",
+    "classe": 2
+  },
+  {
+    "code": "256",
+    "intitule": "Autres formes de participation",
+    "classe": 2
+  },
+  {
+    "code": "257",
+    "intitule": "Créances rattachées à des participations",
+    "classe": 2
+  },
+  {
+    "code": "2571",
+    "intitule": "Créances rattachées à des participations (groupe)",
+    "classe": 2
+  },
+  {
+    "code": "2574",
+    "intitule": "Créances rattachées à des participations (hors groupe)",
+    "classe": 2
+  },
+  {
+    "code": "2575",
+    "intitule": "Versements représentatifs d'apports non capitalisés (appel de fonds)",
+    "classe": 2
+  },
+  {
+    "code": "2576",
+    "intitule": "Avances consolidables",
+    "classe": 2
+  },
+  {
+    "code": "2577",
+    "intitule": "Autres créances rattachées à des participations",
+    "classe": 2
+  },
+  {
+    "code": "258",
+    "intitule": "Créances rattachées à des sociétés en participation",
+    "classe": 2
+  },
+  {
+    "code": "259",
+    "intitule": "Versements restant à effectuer sur titres de participation non libérés",
+    "classe": 2
+  },
+  {
+    "code": "26",
+    "intitule": "Autres immobilisations financières",
+    "classe": 2
+  },
+  {
+    "code": "261",
+    "intitule": "Titres immobilisés (droit de propriété)",
+    "classe": 2
+  },
+  {
+    "code": "2611",
+    "intitule": "Actions",
+    "classe": 2
+  },
+  {
+    "code": "2618",
+    "intitule": "Autres titres",
+    "classe": 2
+  },
+  {
+    "code": "262",
+    "intitule": "Titres immobilisés (droit de créance)",
+    "classe": 2
+  },
+  {
+    "code": "2621",
+    "intitule": "Obligations",
+    "classe": 2
+  },
+  {
+    "code": "2622",
+    "intitule": "Bons",
+    "classe": 2
+  },
+  {
+    "code": "264",
+    "intitule": "Prêts",
+    "classe": 2
+  },
+  {
+    "code": "2641",
+    "intitule": "Prêts participatifs",
+    "classe": 2
+  },
+  {
+    "code": "2642",
+    "intitule": "Prêts aux associés",
+    "classe": 2
+  },
+  {
+    "code": "2643",
+    "intitule": "Prêts au personnel",
+    "classe": 2
+  },
+  {
+    "code": "2645",
+    "intitule": "Prêts assortis de sûretés (à subdiviser)",
+    "classe": 2
+  },
+  {
+    "code": "2648",
+    "intitule": "Autres prêts",
+    "classe": 2
+  },
+  {
+    "code": "265",
+    "intitule": "Dépôts et cautionnements versés",
+    "classe": 2
+  },
+  {
+    "code": "2651",
+    "intitule": "Dépôts",
+    "classe": 2
+  },
+  {
+    "code": "2655",
+    "intitule": "Cautionnements",
+    "classe": 2
+  },
+  {
+    "code": "2656",
+    "intitule": "Dépôts bancaires non courants",
+    "classe": 2
+  },
+  {
+    "code": "2658",
+    "intitule": "Autres",
+    "classe": 2
+  },
+  {
+    "code": "266",
+    "intitule": "Autres créances immobilisées",
+    "classe": 2
+  },
+  {
+    "code": "2661",
+    "intitule": "Créances immobilisées",
+    "classe": 2
+  },
+  {
+    "code": "2667",
+    "intitule": "Créances diverses",
+    "classe": 2
+  },
+  {
+    "code": "2668",
+    "intitule": "Autres créances non courantes",
+    "classe": 2
+  },
+  {
+    "code": "269",
+    "intitule": "Versements restant à effectuer sur titres immobilisés non libérés",
+    "classe": 2
+  },
+  {
+    "code": "27",
+    "intitule": "Autres actifs non courants",
+    "classe": 2
+  },
+  {
+    "code": "271",
+    "intitule": "Frais préliminaires",
+    "classe": 2
+  },
+  {
+    "code": "272",
+    "intitule": "Charges à répartir",
+    "classe": 2
+  },
+  {
+    "code": "273",
+    "intitule": "Frais d'émission et primes de remboursement des emprunts",
+    "classe": 2
+  },
+  {
+    "code": "275",
+    "intitule": "Écarts de conversion",
+    "classe": 2
+  },
+  {
+    "code": "278",
+    "intitule": "Autres",
+    "classe": 2
+  },
+  {
+    "code": "28",
+    "intitule": "Amortissements des immobilisations",
+    "classe": 2
+  },
+  {
+    "code": "281",
+    "intitule": "Amortissements des immobilisations incorporelles (même ventilation que celle du compte 21)",
+    "classe": 2
+  },
+  {
+    "code": "282",
+    "intitule": "Amortissements des immobilisations corporelles (même ventilation que celle du compte 22)",
+    "classe": 2
+  },
+  {
+    "code": "284",
+    "intitule": "Amortissements des immobilisations à statut juridique particulier",
+    "classe": 2
+  },
+  {
+    "code": "29",
+    "intitule": "Provisions pour dépréciation des actifs immobilisés",
+    "classe": 2
+  },
+  {
+    "code": "291",
+    "intitule": "Provisions pour dépréciation des immobilisations incorporelles (même ventilation que celle du compte 21)",
+    "classe": 2
+  },
+  {
+    "code": "292",
+    "intitule": "Provisions pour dépréciation des immobilisations corporelles (même ventilation que celle du compte 22)",
+    "classe": 2
+  },
+  {
+    "code": "293",
+    "intitule": "Provisions pour dépréciation des immobilisations en cours (même ventilation que celle du compte 23)",
+    "classe": 2
+  },
+  {
+    "code": "294",
+    "intitule": "Provisions pour dépréciation des immobilisations à statut juridique particulier",
+    "classe": 2
+  },
+  {
+    "code": "296",
+    "intitule": "Provisions pour dépréciation des autres immobilisations financières (même ventilation que celle du compte 26)",
+    "classe": 2
+  },
+  {
+    "code": "31",
+    "intitule": "Matières premières & fournitures liées",
+    "classe": 3
+  },
+  {
+    "code": "311",
+    "intitule": "Matières premières",
+    "classe": 3
+  },
+  {
+    "code": "313",
+    "intitule": "Fournitures",
+    "classe": 3
+  },
+  {
+    "code": "317",
+    "intitule": "Autres",
+    "classe": 3
+  },
+  {
+    "code": "32",
+    "intitule": "Autres approvisionnements",
+    "classe": 3
+  },
+  {
+    "code": "321",
+    "intitule": "Matières consommables",
+    "classe": 3
+  },
+  {
+    "code": "322",
+    "intitule": "Fournitures consommables",
+    "classe": 3
+  },
+  {
+    "code": "326",
+    "intitule": "Emballages",
+    "classe": 3
+  },
+  {
+    "code": "327",
+    "intitule": "Autres",
+    "classe": 3
+  },
+  {
+    "code": "33",
+    "intitule": "En-cours de production de biens",
+    "classe": 3
+  },
+  {
+    "code": "331",
+    "intitule": "Produits en cours",
+    "classe": 3
+  },
+  {
+    "code": "335",
+    "intitule": "Travaux en cours",
+    "classe": 3
+  },
+  {
+    "code": "34",
+    "intitule": "En-cours de production de services",
+    "classe": 3
+  },
+  {
+    "code": "341",
+    "intitule": "Études en cours",
+    "classe": 3
+  },
+  {
+    "code": "345",
+    "intitule": "Prestations de services en cours",
+    "classe": 3
+  },
+  {
+    "code": "35",
+    "intitule": "Stocks de produits",
+    "classe": 3
+  },
+  {
+    "code": "351",
+    "intitule": "Produits intermédiaires",
+    "classe": 3
+  },
+  {
+    "code": "355",
+    "intitule": "Produits finis",
+    "classe": 3
+  },
+  {
+    "code": "357",
+    "intitule": "Produits résiduels",
+    "classe": 3
+  },
+  {
+    "code": "37",
+    "intitule": "Stocks de marchandises",
+    "classe": 3
+  },
+  {
+    "code": "39",
+    "intitule": "Provisions pour dépréciation des stocks",
+    "classe": 3
+  },
+  {
+    "code": "40",
+    "intitule": "Fournisseurs & comptes rattachés",
+    "classe": 4
+  },
+  {
+    "code": "401",
+    "intitule": "Fournisseurs d'exploitation",
+    "classe": 4
+  },
+  {
+    "code": "4011",
+    "intitule": "Fournisseurs - achats de biens ou de prestations de services",
+    "classe": 4
+  },
+  {
+    "code": "4017",
+    "intitule": "Fournisseurs - retenues de garantie",
+    "classe": 4
+  },
+  {
+    "code": "403",
+    "intitule": "Fournisseurs d'exploitation - effets à payer",
+    "classe": 4
+  },
+  {
+    "code": "404",
+    "intitule": "Fournisseurs d'immobilisations",
+    "classe": 4
+  },
+  {
+    "code": "4041",
+    "intitule": "Fournisseurs - achats d'immobilisations",
+    "classe": 4
+  },
+  {
+    "code": "4047",
+    "intitule": "Fournisseurs d'immobilisations - retenues de garantie",
+    "classe": 4
+  },
+  {
+    "code": "405",
+    "intitule": "Fournisseurs d'immobilisations - effets à payer",
+    "classe": 4
+  },
+  {
+    "code": "408",
+    "intitule": "Fournisseurs - factures non parvenues",
+    "classe": 4
+  },
+  {
+    "code": "4081",
+    "intitule": "Fournisseurs d'exploitation",
+    "classe": 4
+  },
+  {
+    "code": "4084",
+    "intitule": "Fournisseurs d'immobilisations",
+    "classe": 4
+  },
+  {
+    "code": "4088",
+    "intitule": "Fournisseurs - intérêts courus",
+    "classe": 4
+  },
+  {
+    "code": "409",
+    "intitule": "Fournisseurs débiteurs",
+    "classe": 4
+  },
+  {
+    "code": "4091",
+    "intitule": "Fournisseurs - avances et acomptes versés sur commandes",
+    "classe": 4
+  },
+  {
+    "code": "4096",
+    "intitule": "Fournisseurs - créances pour emballages et matériel à rendre",
+    "classe": 4
+  },
+  {
+    "code": "4097",
+    "intitule": "Fournisseurs - autres avoirs",
+    "classe": 4
+  },
+  {
+    "code": "40971",
+    "intitule": "Fournisseurs d'exploitation",
+    "classe": 4
+  },
+  {
+    "code": "40974",
+    "intitule": "Fournisseurs d'immobilisations",
+    "classe": 4
+  },
+  {
+    "code": "4098",
+    "intitule": "Rabais, remises, ristournes à obtenir et autres avoirs non encore reçus",
+    "classe": 4
+  },
+  {
+    "code": "41",
+    "intitule": "Clients & comptes rattachés",
+    "classe": 4
+  },
+  {
+    "code": "411",
+    "intitule": "Clients",
+    "classe": 4
+  },
+  {
+    "code": "4111",
+    "intitule": "Clients - ventes de biens ou de prestations de services",
+    "classe": 4
+  },
+  {
+    "code": "4117",
+    "intitule": "Clients - retenues de garantie",
+    "classe": 4
+  },
+  {
+    "code": "413",
+    "intitule": "Clients - effets à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "416",
+    "intitule": "Clients douteux ou litigieux",
+    "classe": 4
+  },
+  {
+    "code": "417",
+    "intitule": "Créances sur travaux non encore facturables",
+    "classe": 4
+  },
+  {
+    "code": "418",
+    "intitule": "Clients - produits non encore facturés (produits à recevoir)",
+    "classe": 4
+  },
+  {
+    "code": "4181",
+    "intitule": "Factures à établir",
+    "classe": 4
+  },
+  {
+    "code": "4188",
+    "intitule": "Intérêts courus",
+    "classe": 4
+  },
+  {
+    "code": "419",
+    "intitule": "Clients créditeurs",
+    "classe": 4
+  },
+  {
+    "code": "4191",
+    "intitule": "Clients - avances et acomptes reçus sur commandes",
+    "classe": 4
+  },
+  {
+    "code": "4196",
+    "intitule": "Clients - dettes pour emballages et matériel consignés",
+    "classe": 4
+  },
+  {
+    "code": "4197",
+    "intitule": "Clients - autres avoirs",
+    "classe": 4
+  },
+  {
+    "code": "4198",
+    "intitule": "Rabais, remises, ristournes à accorder et autres avoirs à établir",
+    "classe": 4
+  },
+  {
+    "code": "42",
+    "intitule": "Personnel & comptes rattachés",
+    "classe": 4
+  },
+  {
+    "code": "421",
+    "intitule": "Personnel - avances et acomptes",
+    "classe": 4
+  },
+  {
+    "code": "422",
+    "intitule": "Comités d'entreprises et autres organes représentatifs du personnel",
+    "classe": 4
+  },
+  {
+    "code": "423",
+    "intitule": "Personnel, œuvres sociales",
+    "classe": 4
+  },
+  {
+    "code": "425",
+    "intitule": "Personnel - rémunérations dues",
+    "classe": 4
+  },
+  {
+    "code": "426",
+    "intitule": "Personnel - dépôts",
+    "classe": 4
+  },
+  {
+    "code": "427",
+    "intitule": "Personnel - oppositions",
+    "classe": 4
+  },
+  {
+    "code": "428",
+    "intitule": "Personnel - charges à payer & produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "4282",
+    "intitule": "Dettes provisionnées pour congés à payer",
+    "classe": 4
+  },
+  {
+    "code": "4286",
+    "intitule": "Autres charges à payer",
+    "classe": 4
+  },
+  {
+    "code": "4287",
+    "intitule": "Produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "43",
+    "intitule": "Etat & collectivités publiques",
+    "classe": 4
+  },
+  {
+    "code": "431",
+    "intitule": "Etat - subventions à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "432",
+    "intitule": "Etat, impôts et taxes retenus à la source",
+    "classe": 4
+  },
+  {
+    "code": "433",
+    "intitule": "Opérations particulières avec l'Etat, les collectivités publiques, les organismes internationaux",
+    "classe": 4
+  },
+  {
+    "code": "434",
+    "intitule": "Etat - impôts sur les bénéfices",
+    "classe": 4
+  },
+  {
+    "code": "4341",
+    "intitule": "Retenue à la source",
+    "classe": 4
+  },
+  {
+    "code": "4342",
+    "intitule": "Acomptes provisionnels",
+    "classe": 4
+  },
+  {
+    "code": "4343",
+    "intitule": "Impôt à liquider",
+    "classe": 4
+  },
+  {
+    "code": "4349",
+    "intitule": "Impôts différés",
+    "classe": 4
+  },
+  {
+    "code": "435",
+    "intitule": "Obligations cautionnées",
+    "classe": 4
+  },
+  {
+    "code": "436",
+    "intitule": "Etat - taxes sur le chiffre d'affaires",
+    "classe": 4
+  },
+  {
+    "code": "4365",
+    "intitule": "Taxes sur le chiffre d'affaires à décaisser",
+    "classe": 4
+  },
+  {
+    "code": "43651",
+    "intitule": "TVA à payer",
+    "classe": 4
+  },
+  {
+    "code": "43658",
+    "intitule": "Autres taxes sur le chiffre d'affaires",
+    "classe": 4
+  },
+  {
+    "code": "4366",
+    "intitule": "Taxes sur le chiffre d'affaires déductibles",
+    "classe": 4
+  },
+  {
+    "code": "43662",
+    "intitule": "TVA sur immobilisations",
+    "classe": 4
+  },
+  {
+    "code": "43663",
+    "intitule": "TVA transférée par d'autres entreprises",
+    "classe": 4
+  },
+  {
+    "code": "43666",
+    "intitule": "TVA sur autres biens et services",
+    "classe": 4
+  },
+  {
+    "code": "43667",
+    "intitule": "Crédit de TVA à reporter",
+    "classe": 4
+  },
+  {
+    "code": "43668",
+    "intitule": "Autres taxes sur le chiffre d'affaires",
+    "classe": 4
+  },
+  {
+    "code": "4367",
+    "intitule": "Taxes sur le chiffre d'affaires collectées par l'entreprise",
+    "classe": 4
+  },
+  {
+    "code": "43671",
+    "intitule": "TVA collectée",
+    "classe": 4
+  },
+  {
+    "code": "43678",
+    "intitule": "Autres taxes sur le chiffre d'affaires",
+    "classe": 4
+  },
+  {
+    "code": "4368",
+    "intitule": "Taxes sur le chiffre d'affaires à régulariser ou en attente",
+    "classe": 4
+  },
+  {
+    "code": "437",
+    "intitule": "Autres impôts, taxes et versements assimilés",
+    "classe": 4
+  },
+  {
+    "code": "438",
+    "intitule": "Etat - charges à payer et produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "4382",
+    "intitule": "Charges fiscales sur congés à payer",
+    "classe": 4
+  },
+  {
+    "code": "4386",
+    "intitule": "Autres charges à payer",
+    "classe": 4
+  },
+  {
+    "code": "4387",
+    "intitule": "Produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "44",
+    "intitule": "Sociétés du groupe & associés",
+    "classe": 4
+  },
+  {
+    "code": "441",
+    "intitule": "Groupe",
+    "classe": 4
+  },
+  {
+    "code": "4411",
+    "intitule": "Créances et intérêts courus",
+    "classe": 4
+  },
+  {
+    "code": "4412",
+    "intitule": "Dettes et intérêts à payer",
+    "classe": 4
+  },
+  {
+    "code": "442",
+    "intitule": "Associés - comptes courants",
+    "classe": 4
+  },
+  {
+    "code": "4421",
+    "intitule": "Principal",
+    "classe": 4
+  },
+  {
+    "code": "4428",
+    "intitule": "Intérêts courus",
+    "classe": 4
+  },
+  {
+    "code": "446",
+    "intitule": "Associés - opérations sur le capital",
+    "classe": 4
+  },
+  {
+    "code": "447",
+    "intitule": "Associés - dividendes à payer",
+    "classe": 4
+  },
+  {
+    "code": "448",
+    "intitule": "Associés - opérations faites en commun",
+    "classe": 4
+  },
+  {
+    "code": "4481",
+    "intitule": "Opérations courantes",
+    "classe": 4
+  },
+  {
+    "code": "4488",
+    "intitule": "Intérêts courus",
+    "classe": 4
+  },
+  {
+    "code": "45",
+    "intitule": "Débiteurs divers & créditeurs divers",
+    "classe": 4
+  },
+  {
+    "code": "452",
+    "intitule": "Créances sur cessions d'immobilisations",
+    "classe": 4
+  },
+  {
+    "code": "453",
+    "intitule": "Sécurité sociale et autres organismes sociaux",
+    "classe": 4
+  },
+  {
+    "code": "4531",
+    "intitule": "Organismes sociaux",
+    "classe": 4
+  },
+  {
+    "code": "45311",
+    "intitule": "CNSS",
+    "classe": 4
+  },
+  {
+    "code": "45318",
+    "intitule": "Autres",
+    "classe": 4
+  },
+  {
+    "code": "4538",
+    "intitule": "Organismes sociaux - charges à payer et produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "45382",
+    "intitule": "Charges sociales sur congés à payer",
+    "classe": 4
+  },
+  {
+    "code": "45386",
+    "intitule": "Autres charges à payer",
+    "classe": 4
+  },
+  {
+    "code": "45387",
+    "intitule": "Produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "454",
+    "intitule": "Dettes sur acquisitions de valeurs mobilières de placement",
+    "classe": 4
+  },
+  {
+    "code": "455",
+    "intitule": "Créances sur cessions de valeurs mobilières de placement",
+    "classe": 4
+  },
+  {
+    "code": "457",
+    "intitule": "Autres comptes débiteurs ou créditeurs",
+    "classe": 4
+  },
+  {
+    "code": "458",
+    "intitule": "Diverses charges à payer et produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "4586",
+    "intitule": "Charges à payer",
+    "classe": 4
+  },
+  {
+    "code": "4587",
+    "intitule": "Produits à recevoir",
+    "classe": 4
+  },
+  {
+    "code": "46",
+    "intitule": "Comptes transitoires ou d'attente",
+    "classe": 4
+  },
+  {
+    "code": "461",
+    "intitule": "Compte d'attente",
+    "classe": 4
+  },
+  {
+    "code": "465",
+    "intitule": "Différence de conversion sur éléments courants",
+    "classe": 4
+  },
+  {
+    "code": "4651",
+    "intitule": "Différences de conversion actif",
+    "classe": 4
+  },
+  {
+    "code": "4652",
+    "intitule": "Différences de conversion passif",
+    "classe": 4
+  },
+  {
+    "code": "468",
+    "intitule": "Autres comptes transitoires",
+    "classe": 4
+  },
+  {
+    "code": "47",
+    "intitule": "Comptes de régularisation",
+    "classe": 4
+  },
+  {
+    "code": "471",
+    "intitule": "Charges constatées d'avance",
+    "classe": 4
+  },
+  {
+    "code": "472",
+    "intitule": "Produits constatés d'avance",
+    "classe": 4
+  },
+  {
+    "code": "478",
+    "intitule": "Comptes de répartition périodique de charges et produits",
+    "classe": 4
+  },
+  {
+    "code": "4786",
+    "intitule": "Charges",
+    "classe": 4
+  },
+  {
+    "code": "4787",
+    "intitule": "Produits",
+    "classe": 4
+  },
+  {
+    "code": "48",
+    "intitule": "Provisions courantes pour risques et charges",
+    "classe": 4
+  },
+  {
+    "code": "49",
+    "intitule": "Provisions pour dépréciation des comptes de tiers",
+    "classe": 4
+  },
+  {
+    "code": "491",
+    "intitule": "Provisions pour dépréciation des comptes clients",
+    "classe": 4
+  },
+  {
+    "code": "494",
+    "intitule": "Provisions pour dépréciation des comptes de groupe et associés",
+    "classe": 4
+  },
+  {
+    "code": "4941",
+    "intitule": "Comptes du groupe",
+    "classe": 4
+  },
+  {
+    "code": "4942",
+    "intitule": "Comptes courants des associés",
+    "classe": 4
+  },
+  {
+    "code": "4948",
+    "intitule": "Opérations faites en commun",
+    "classe": 4
+  },
+  {
+    "code": "495",
+    "intitule": "Provisions pour dépréciation des comptes de débiteurs divers",
+    "classe": 4
+  },
+  {
+    "code": "4952",
+    "intitule": "Créances sur cession d'immobilisation",
+    "classe": 4
+  },
+  {
+    "code": "4955",
+    "intitule": "Créances sur cession des valeurs mobilières de placement",
+    "classe": 4
+  },
+  {
+    "code": "4957",
+    "intitule": "Autres comptes débiteurs",
+    "classe": 4
+  },
+  {
+    "code": "50",
+    "intitule": "Emprunts et autres dettes financières courants",
+    "classe": 5
+  },
+  {
+    "code": "501",
+    "intitule": "Emprunts courants liés au cycle d'exploitation",
+    "classe": 5
+  },
+  {
+    "code": "505",
+    "intitule": "Échéances à moins d'un an sur emprunts non courants",
+    "classe": 5
+  },
+  {
+    "code": "506",
+    "intitule": "Concours bancaires courants",
+    "classe": 5
+  },
+  {
+    "code": "5061",
+    "intitule": "Crédit de mobilisation de créances commerciales",
+    "classe": 5
+  },
+  {
+    "code": "5063",
+    "intitule": "Mobilisation de créances nées à l'étranger",
+    "classe": 5
+  },
+  {
+    "code": "5067",
+    "intitule": "Autres concours bancaires",
+    "classe": 5
+  },
+  {
+    "code": "507",
+    "intitule": "Emprunts échus et impayés",
+    "classe": 5
+  },
+  {
+    "code": "508",
+    "intitule": "Intérêts courus (à subdiviser selon la même ventilation que le compte 50)",
+    "classe": 5
+  },
+  {
+    "code": "51",
+    "intitule": "Prêts et autres créances financières courants",
+    "classe": 5
+  },
+  {
+    "code": "511",
+    "intitule": "Prêts courants liés au cycle d'exploitation",
+    "classe": 5
+  },
+  {
+    "code": "516",
+    "intitule": "Échéances à moins d'un an sur prêts non courants",
+    "classe": 5
+  },
+  {
+    "code": "517",
+    "intitule": "Échéances à moins d'un an sur autres créances financières",
+    "classe": 5
+  },
+  {
+    "code": "518",
+    "intitule": "Intérêts courus",
+    "classe": 5
+  },
+  {
+    "code": "52",
+    "intitule": "Placements courants",
+    "classe": 5
+  },
+  {
+    "code": "523",
+    "intitule": "Actions",
+    "classe": 5
+  },
+  {
+    "code": "5231",
+    "intitule": "Titres cotés",
+    "classe": 5
+  },
+  {
+    "code": "5235",
+    "intitule": "Titres non cotés",
+    "classe": 5
+  },
+  {
+    "code": "524",
+    "intitule": "Autres titres conférant un droit de propriété",
+    "classe": 5
+  },
+  {
+    "code": "525",
+    "intitule": "Obligations et bons émis par la société et rachetés par elle",
+    "classe": 5
+  },
+  {
+    "code": "526",
+    "intitule": "Obligations",
+    "classe": 5
+  },
+  {
+    "code": "5261",
+    "intitule": "Titres cotés",
+    "classe": 5
+  },
+  {
+    "code": "5265",
+    "intitule": "Titres non cotés",
+    "classe": 5
+  },
+  {
+    "code": "5266",
+    "intitule": "Échéances à moins d'un an sur les obligations immobilisées",
+    "classe": 5
+  },
+  {
+    "code": "527",
+    "intitule": "Bons du trésor et bons de caisse à court terme",
+    "classe": 5
+  },
+  {
+    "code": "528",
+    "intitule": "Autres placements courants et créances assimilées",
+    "classe": 5
+  },
+  {
+    "code": "5281",
+    "intitule": "Autres valeurs mobilières",
+    "classe": 5
+  },
+  {
+    "code": "5288",
+    "intitule": "Intérêts courus sur obligations, bons et valeurs assimilées",
+    "classe": 5
+  },
+  {
+    "code": "529",
+    "intitule": "Versements restant à effectuer sur valeurs mobilières de placement non libérées",
+    "classe": 5
+  },
+  {
+    "code": "53",
+    "intitule": "Banques, établissements financiers et assimilés",
+    "classe": 5
+  },
+  {
+    "code": "531",
+    "intitule": "Valeurs à l'encaissement",
+    "classe": 5
+  },
+  {
+    "code": "5311",
+    "intitule": "Coupons échus à l'encaissement",
+    "classe": 5
+  },
+  {
+    "code": "5312",
+    "intitule": "Chèques à encaisser",
+    "classe": 5
+  },
+  {
+    "code": "5313",
+    "intitule": "Effets à l'encaissement",
+    "classe": 5
+  },
+  {
+    "code": "5314",
+    "intitule": "Effets à l'escompte",
+    "classe": 5
+  },
+  {
+    "code": "532",
+    "intitule": "Banques",
+    "classe": 5
+  },
+  {
+    "code": "5321",
+    "intitule": "Comptes en dinars",
+    "classe": 5
+  },
+  {
+    "code": "5324",
+    "intitule": "Comptes en devises",
+    "classe": 5
+  },
+  {
+    "code": "535",
+    "intitule": "Comptes au trésor",
+    "classe": 5
+  },
+  {
+    "code": "537",
+    "intitule": "Autres organismes financiers",
+    "classe": 5
+  },
+  {
+    "code": "54",
+    "intitule": "Caisse",
+    "classe": 5
+  },
+  {
+    "code": "541",
+    "intitule": "Caisse siège social",
+    "classe": 5
+  },
+  {
+    "code": "5411",
+    "intitule": "Caisse en dinars",
+    "classe": 5
+  },
+  {
+    "code": "5414",
+    "intitule": "Caisse en devises",
+    "classe": 5
+  },
+  {
+    "code": "542",
+    "intitule": "Caisses succursales",
+    "classe": 5
+  },
+  {
+    "code": "55",
+    "intitule": "Régies d'avances & accréditifs",
+    "classe": 5
+  },
+  {
+    "code": "58",
+    "intitule": "Virements internes",
+    "classe": 5
+  },
+  {
+    "code": "59",
+    "intitule": "Provisions pour dépréciation des comptes financiers",
+    "classe": 5
+  },
+  {
+    "code": "60",
+    "intitule": "Achats (sauf 603) [3]",
+    "classe": 6
+  },
+  {
+    "code": "601",
+    "intitule": "Achats stockés - Matières premières et fournitures liées",
+    "classe": 6
+  },
+  {
+    "code": "602",
+    "intitule": "Achats stockés - Autres approvisionnements",
+    "classe": 6
+  },
+  {
+    "code": "6021",
+    "intitule": "Matières consommables",
+    "classe": 6
+  },
+  {
+    "code": "6022",
+    "intitule": "Fournitures consommables",
+    "classe": 6
+  },
+  {
+    "code": "6026",
+    "intitule": "Emballages",
+    "classe": 6
+  },
+  {
+    "code": "603",
+    "intitule": "Variation des stocks (approvisionnements et marchandises)",
+    "classe": 6
+  },
+  {
+    "code": "6032",
+    "intitule": "Variation des stocks des autres approvisionnements",
+    "classe": 6
+  },
+  {
+    "code": "604",
+    "intitule": "Achats d’études et de prestations de services (y compris achat de sous-traitance de production)",
+    "classe": 6
+  },
+  {
+    "code": "605",
+    "intitule": "Achats de matériel, équipements et travaux",
+    "classe": 6
+  },
+  {
+    "code": "606",
+    "intitule": "Achats non stockés de matières et fournitures",
+    "classe": 6
+  },
+  {
+    "code": "607",
+    "intitule": "Achats de marchandises",
+    "classe": 6
+  },
+  {
+    "code": "608",
+    "intitule": "Achats liés à une modification comptable à prendre en compte dans le résultat de l'exercice ou à une activité abandonnée",
+    "classe": 6
+  },
+  {
+    "code": "609",
+    "intitule": "Rabais, remises et ristournes obtenus sur achats",
+    "classe": 6
+  },
+  {
+    "code": "6098",
+    "intitule": "Liés à une modification comptable à prendre en compte dans le résultat de l'exercice ou à une activité abandonnée",
+    "classe": 6
+  },
+  {
+    "code": "61",
+    "intitule": "Services extérieurs",
+    "classe": 6
+  },
+  {
+    "code": "611",
+    "intitule": "Sous-traitance générale",
+    "classe": 6
+  },
+  {
+    "code": "612",
+    "intitule": "Redevances pour utilisation d'immobilisations concédées",
+    "classe": 6
+  },
+  {
+    "code": "613",
+    "intitule": "Locations (y compris malis sur emballages)",
+    "classe": 6
+  },
+  {
+    "code": "614",
+    "intitule": "Charges locatives et de copropriété",
+    "classe": 6
+  },
+  {
+    "code": "615",
+    "intitule": "Entretien et réparations",
+    "classe": 6
+  },
+  {
+    "code": "616",
+    "intitule": "Primes d'assurances",
+    "classe": 6
+  },
+  {
+    "code": "617",
+    "intitule": "Études, recherches et divers services extérieurs",
+    "classe": 6
+  },
+  {
+    "code": "619",
+    "intitule": "Rabais, remises et ristournes obtenus sur services extérieurs",
+    "classe": 6
+  },
+  {
+    "code": "62",
+    "intitule": "Autres services extérieurs",
+    "classe": 6
+  },
+  {
+    "code": "621",
+    "intitule": "Personnel extérieur à l'entreprise",
+    "classe": 6
+  },
+  {
+    "code": "622",
+    "intitule": "Rémunération d'intermédiaires et honoraires",
+    "classe": 6
+  },
+  {
+    "code": "623",
+    "intitule": "Publicité, publications, relations publiques",
+    "classe": 6
+  },
+  {
+    "code": "624",
+    "intitule": "Transports de biens et transports collectifs du personnel",
+    "classe": 6
+  },
+  {
+    "code": "6241",
+    "intitule": "Transports sur achats",
+    "classe": 6
+  },
+  {
+    "code": "6242",
+    "intitule": "Transports sur ventes",
+    "classe": 6
+  },
+  {
+    "code": "6244",
+    "intitule": "Transports administratifs",
+    "classe": 6
+  },
+  {
+    "code": "6247",
+    "intitule": "Transports collectifs du personnel",
+    "classe": 6
+  },
+  {
+    "code": "6248",
+    "intitule": "Divers",
+    "classe": 6
+  },
+  {
+    "code": "625",
+    "intitule": "Déplacements, missions et réceptions",
+    "classe": 6
+  },
+  {
+    "code": "6251",
+    "intitule": "Voyages et déplacements",
+    "classe": 6
+  },
+  {
+    "code": "6255",
+    "intitule": "Frais de déménagement",
+    "classe": 6
+  },
+  {
+    "code": "6256",
+    "intitule": "Missions",
+    "classe": 6
+  },
+  {
+    "code": "6257",
+    "intitule": "Réceptions",
+    "classe": 6
+  },
+  {
+    "code": "626",
+    "intitule": "Frais postaux et frais de télécommunications",
+    "classe": 6
+  },
+  {
+    "code": "627",
+    "intitule": "Services bancaires et assimilés",
+    "classe": 6
+  },
+  {
+    "code": "6271",
+    "intitule": "Frais sur titres (achats, vente, garde)",
+    "classe": 6
+  },
+  {
+    "code": "6272",
+    "intitule": "Commissions et frais sur émission d'emprunts",
+    "classe": 6
+  },
+  {
+    "code": "6275",
+    "intitule": "Frais sur effets",
+    "classe": 6
+  },
+  {
+    "code": "6276",
+    "intitule": "Location de coffres",
+    "classe": 6
+  },
+  {
+    "code": "6278",
+    "intitule": "Autres frais et commissions sur prestations de services",
+    "classe": 6
+  },
+  {
+    "code": "629",
+    "intitule": "Rabais, remises et ristournes obtenus sur autres services extérieurs",
+    "classe": 6
+  },
+  {
+    "code": "63",
+    "intitule": "Charges diverses ordinaires",
+    "classe": 6
+  },
+  {
+    "code": "631",
+    "intitule": "Redevances pour concessions de marques, brevets, licences, procédés, droits et valeurs similaires",
+    "classe": 6
+  },
+  {
+    "code": "633",
+    "intitule": "Jetons de présence",
+    "classe": 6
+  },
+  {
+    "code": "634",
+    "intitule": "Pertes sur créances irrécouvrables",
+    "classe": 6
+  },
+  {
+    "code": "6341",
+    "intitule": "Créances de l'exercice",
+    "classe": 6
+  },
+  {
+    "code": "6344",
+    "intitule": "Créances des exercices antérieurs",
+    "classe": 6
+  },
+  {
+    "code": "635",
+    "intitule": "Quotes-parts de résultat sur opérations faites en commun",
+    "classe": 6
+  },
+  {
+    "code": "6351",
+    "intitule": "Quote-part de bénéfice transférée (comptabilité du gérant)",
+    "classe": 6
+  },
+  {
+    "code": "6355",
+    "intitule": "Quote-part de perte supportée (comptabilité des associés non gérants)",
+    "classe": 6
+  },
+  {
+    "code": "636",
+    "intitule": "Charges nettes sur cessions d'immobilisations et autres pertes sur éléments non récurrents ou exceptionnels",
+    "classe": 6
+  },
+  {
+    "code": "637",
+    "intitule": "Réduction de valeur",
+    "classe": 6
+  },
+  {
+    "code": "64",
+    "intitule": "Charges de personnel",
+    "classe": 6
+  },
+  {
+    "code": "640",
+    "intitule": "Salaires et compléments de salaires",
+    "classe": 6
+  },
+  {
+    "code": "6400",
+    "intitule": "Salaires",
+    "classe": 6
+  },
+  {
+    "code": "6401",
+    "intitule": "Heures supplémentaires",
+    "classe": 6
+  },
+  {
+    "code": "6402",
+    "intitule": "Primes",
+    "classe": 6
+  },
+  {
+    "code": "6403",
+    "intitule": "Gratifications",
+    "classe": 6
+  },
+  {
+    "code": "6404",
+    "intitule": "Avantages en nature",
+    "classe": 6
+  },
+  {
+    "code": "6409",
+    "intitule": "Autres compléments de salaires",
+    "classe": 6
+  },
+  {
+    "code": "642",
+    "intitule": "Appointements et compléments d'appointements",
+    "classe": 6
+  },
+  {
+    "code": "6420",
+    "intitule": "Appointements",
+    "classe": 6
+  },
+  {
+    "code": "6421",
+    "intitule": "Heures supplémentaires",
+    "classe": 6
+  },
+  {
+    "code": "6422",
+    "intitule": "Primes",
+    "classe": 6
+  },
+  {
+    "code": "6423",
+    "intitule": "Gratifications",
+    "classe": 6
+  },
+  {
+    "code": "6424",
+    "intitule": "Avantages en nature",
+    "classe": 6
+  },
+  {
+    "code": "6429",
+    "intitule": "Autres compléments d'appointements",
+    "classe": 6
+  },
+  {
+    "code": "643",
+    "intitule": "Indemnités représentatives de frais",
+    "classe": 6
+  },
+  {
+    "code": "644",
+    "intitule": "Commissions au personnel",
+    "classe": 6
+  },
+  {
+    "code": "6440",
+    "intitule": "Commissions sur achats",
+    "classe": 6
+  },
+  {
+    "code": "6441",
+    "intitule": "Commissions sur ventes",
+    "classe": 6
+  },
+  {
+    "code": "645",
+    "intitule": "Rémunérations des administrateurs, gérants et associés",
+    "classe": 6
+  },
+  {
+    "code": "646",
+    "intitule": "Charges connexes aux salaires, appointements, commissions et rémunérations",
+    "classe": 6
+  },
+  {
+    "code": "6460",
+    "intitule": "Charges connexes aux salaires",
+    "classe": 6
+  },
+  {
+    "code": "64600",
+    "intitule": "Congés payés",
+    "classe": 6
+  },
+  {
+    "code": "64602",
+    "intitule": "Indemnités de préavis et de licenciements (gratification de fin de service)",
+    "classe": 6
+  },
+  {
+    "code": "64604",
+    "intitule": "Supplément familial",
+    "classe": 6
+  },
+  {
+    "code": "6462",
+    "intitule": "Charges connexes aux appointements",
+    "classe": 6
+  },
+  {
+    "code": "64620",
+    "intitule": "Congés payés",
+    "classe": 6
+  },
+  {
+    "code": "64622",
+    "intitule": "Indemnités de préavis et de licenciement (gratification de fin de service)",
+    "classe": 6
+  },
+  {
+    "code": "64624",
+    "intitule": "Supplément familial",
+    "classe": 6
+  },
+  {
+    "code": "6464",
+    "intitule": "Charges connexes aux commissions",
+    "classe": 6
+  },
+  {
+    "code": "64640",
+    "intitule": "Congés payés",
+    "classe": 6
+  },
+  {
+    "code": "64642",
+    "intitule": "Indemnités de préavis et de licenciement (gratification de fin de service)",
+    "classe": 6
+  },
+  {
+    "code": "64644",
+    "intitule": "Supplément familial",
+    "classe": 6
+  },
+  {
+    "code": "6465",
+    "intitule": "Charges connexes aux rémunérations des administrateurs et gérants",
+    "classe": 6
+  },
+  {
+    "code": "64650",
+    "intitule": "Congés payés",
+    "classe": 6
+  },
+  {
+    "code": "64652",
+    "intitule": "Indemnités de préavis et de licenciement",
+    "classe": 6
+  },
+  {
+    "code": "64654",
+    "intitule": "Supplément familial",
+    "classe": 6
+  },
+  {
+    "code": "647",
+    "intitule": "Charges sociales légales",
+    "classe": 6
+  },
+  {
+    "code": "6470",
+    "intitule": "Cotisations de sécurité sociale sur salaires",
+    "classe": 6
+  },
+  {
+    "code": "6472",
+    "intitule": "Cotisations de sécurité sociale sur appointements",
+    "classe": 6
+  },
+  {
+    "code": "6474",
+    "intitule": "Cotisations de sécurité sociale sur commissions",
+    "classe": 6
+  },
+  {
+    "code": "6475",
+    "intitule": "Cotisations de sécurité sociale sur rémunérations des administrateurs et gérants",
+    "classe": 6
+  },
+  {
+    "code": "6476",
+    "intitule": "Prestations directes",
+    "classe": 6
+  },
+  {
+    "code": "648",
+    "intitule": "Charges de personnel liées à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 6
+  },
+  {
+    "code": "649",
+    "intitule": "Autres charges de personnel et autres charges sociales",
+    "classe": 6
+  },
+  {
+    "code": "6490",
+    "intitule": "Autres charges de personnel",
+    "classe": 6
+  },
+  {
+    "code": "6495",
+    "intitule": "Au tres charges sociales",
+    "classe": 6
+  },
+  {
+    "code": "65",
+    "intitule": "Charges financières",
+    "classe": 6
+  },
+  {
+    "code": "651",
+    "intitule": "Charges d'intérêts",
+    "classe": 6
+  },
+  {
+    "code": "6511",
+    "intitule": "Intérêts des emprunts et dettes",
+    "classe": 6
+  },
+  {
+    "code": "65116",
+    "intitule": "Des emprunts et dettes assimilées",
+    "classe": 6
+  },
+  {
+    "code": "65117",
+    "intitule": "Des dettes rattachées à des participations",
+    "classe": 6
+  },
+  {
+    "code": "6515",
+    "intitule": "Intérêts des comptes courants et des dépôts créditeurs",
+    "classe": 6
+  },
+  {
+    "code": "6516",
+    "intitule": "Intérêts bancaires et sur opérations de financement",
+    "classe": 6
+  },
+  {
+    "code": "6517",
+    "intitule": "Intérêts des obligations cautionnées",
+    "classe": 6
+  },
+  {
+    "code": "6518",
+    "intitule": "Intérêts des autres dettes (y compris les pénalités et intérêts de retard sur emprunts)",
+    "classe": 6
+  },
+  {
+    "code": "653",
+    "intitule": "Pertes sur créances liées à des participations",
+    "classe": 6
+  },
+  {
+    "code": "654",
+    "intitule": "Escomptes accordés",
+    "classe": 6
+  },
+  {
+    "code": "655",
+    "intitule": "Pertes de change",
+    "classe": 6
+  },
+  {
+    "code": "656",
+    "intitule": "Charges nettes sur cessions de valeurs mobilières",
+    "classe": 6
+  },
+  {
+    "code": "657",
+    "intitule": "Autres charges financières",
+    "classe": 6
+  },
+  {
+    "code": "658",
+    "intitule": "Charges financières liées à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 6
+  },
+  {
+    "code": "66",
+    "intitule": "Impôts, taxes et versements assimilés",
+    "classe": 6
+  },
+  {
+    "code": "661",
+    "intitule": "Impôts, taxes et versements assimilés sur rémunérations",
+    "classe": 6
+  },
+  {
+    "code": "6612",
+    "intitule": "FOPROLOS",
+    "classe": 6
+  },
+  {
+    "code": "6618",
+    "intitule": "Autres",
+    "classe": 6
+  },
+  {
+    "code": "665",
+    "intitule": "Autres impôts, taxes et versements assimilés",
+    "classe": 6
+  },
+  {
+    "code": "6651",
+    "intitule": "Impôts et taxes divers (sauf impôts sur les bénéfices)",
+    "classe": 6
+  },
+  {
+    "code": "6652",
+    "intitule": "Taxes sur le chiffre d'affaires non récupérables",
+    "classe": 6
+  },
+  {
+    "code": "6654",
+    "intitule": "Droits d'enregistrement et de timbre",
+    "classe": 6
+  },
+  {
+    "code": "6655",
+    "intitule": "Taxes sur les véhicules",
+    "classe": 6
+  },
+  {
+    "code": "6658",
+    "intitule": "Autres droits",
+    "classe": 6
+  },
+  {
+    "code": "668",
+    "intitule": "Impôts et taxes liés à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 6
+  },
+  {
+    "code": "67",
+    "intitule": "Pertes extraordinaires",
+    "classe": 6
+  },
+  {
+    "code": "68",
+    "intitule": "Dotations aux amortissements et aux provisions",
+    "classe": 6
+  },
+  {
+    "code": "681",
+    "intitule": "Dotations aux amortissements et aux provisions - charges ordinaires (autres que financières)",
+    "classe": 6
+  },
+  {
+    "code": "6811",
+    "intitule": "Dotations aux amortissements des immobilisations incorporelles et corporelles",
+    "classe": 6
+  },
+  {
+    "code": "68111",
+    "intitule": "Immobilisations incorporelles",
+    "classe": 6
+  },
+  {
+    "code": "68112",
+    "intitule": "Immobilisations corporelles",
+    "classe": 6
+  },
+  {
+    "code": "6812",
+    "intitule": "Dotations aux résorptions des charges reportées",
+    "classe": 6
+  },
+  {
+    "code": "6815",
+    "intitule": "Dotations aux provisions pour risques et charges d'exploitation",
+    "classe": 6
+  },
+  {
+    "code": "6816",
+    "intitule": "Dotations aux provisions pour dépréciation des immobilisations incorporelles et corporelles",
+    "classe": 6
+  },
+  {
+    "code": "68161",
+    "intitule": "Immobilisations incorporelles",
+    "classe": 6
+  },
+  {
+    "code": "68162",
+    "intitule": "Immobilisations corporelles",
+    "classe": 6
+  },
+  {
+    "code": "68173",
+    "intitule": "Stocks et en-cours",
+    "classe": 6
+  },
+  {
+    "code": "68174",
+    "intitule": "Créances",
+    "classe": 6
+  },
+  {
+    "code": "686",
+    "intitule": "Dotations aux amortissements et aux provisions - charges financières",
+    "classe": 6
+  },
+  {
+    "code": "6861",
+    "intitule": "Dotations aux amortissements des primes de remboursement des obligations",
+    "classe": 6
+  },
+  {
+    "code": "6865",
+    "intitule": "Dotations aux provisions pour risques et charges financières",
+    "classe": 6
+  },
+  {
+    "code": "6866",
+    "intitule": "Dotations aux provisions pour dépréciation des éléments financiers",
+    "classe": 6
+  },
+  {
+    "code": "68662",
+    "intitule": "Immobilisations financières",
+    "classe": 6
+  },
+  {
+    "code": "68665",
+    "intitule": "Placements et prêts courants",
+    "classe": 6
+  },
+  {
+    "code": "69",
+    "intitule": "Impôts sur les bénéfices",
+    "classe": 6
+  },
+  {
+    "code": "691",
+    "intitule": "Impôts sur les bénéfices calculés sur le résultat des activités ordinaires",
+    "classe": 6
+  },
+  {
+    "code": "695",
+    "intitule": "Autres impôts sur les bénéfices (régimes particuliers)",
+    "classe": 6
+  },
+  {
+    "code": "697",
+    "intitule": "Impôts sur les bénéfices calculés sur les éléments extraordinaires",
+    "classe": 6
+  },
+  {
+    "code": "70",
+    "intitule": "Ventes de produits fabriqués, prestations de services, marchandises",
+    "classe": 7
+  },
+  {
+    "code": "701",
+    "intitule": "Ventes de produits finis",
+    "classe": 7
+  },
+  {
+    "code": "7011",
+    "intitule": "Produits finis achevés",
+    "classe": 7
+  },
+  {
+    "code": "7012",
+    "intitule": "Produits finis non achevés (contrat de longue durée)",
+    "classe": 7
+  },
+  {
+    "code": "702",
+    "intitule": "Ventes de produits intermédiaires",
+    "classe": 7
+  },
+  {
+    "code": "703",
+    "intitule": "Ventes de produits résiduels",
+    "classe": 7
+  },
+  {
+    "code": "704",
+    "intitule": "Travaux",
+    "classe": 7
+  },
+  {
+    "code": "705",
+    "intitule": "Études et prestations de services",
+    "classe": 7
+  },
+  {
+    "code": "706",
+    "intitule": "Produits des activités annexes",
+    "classe": 7
+  },
+  {
+    "code": "707",
+    "intitule": "Ventes de marchandises",
+    "classe": 7
+  },
+  {
+    "code": "708",
+    "intitule": "Ventes liées à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 7
+  },
+  {
+    "code": "709",
+    "intitule": "Rabais, remises et ristournes accordés par l'entreprise",
+    "classe": 7
+  },
+  {
+    "code": "7091",
+    "intitule": "Sur ventes de produits finis",
+    "classe": 7
+  },
+  {
+    "code": "7092",
+    "intitule": "Sur ventes de produits intermédiaires",
+    "classe": 7
+  },
+  {
+    "code": "7094",
+    "intitule": "Sur travaux",
+    "classe": 7
+  },
+  {
+    "code": "7095",
+    "intitule": "Sur études et prestations de services",
+    "classe": 7
+  },
+  {
+    "code": "7096",
+    "intitule": "Sur activités annexes",
+    "classe": 7
+  },
+  {
+    "code": "7097",
+    "intitule": "Sur ventes de marchandises",
+    "classe": 7
+  },
+  {
+    "code": "7098",
+    "intitule": "Sur ventes liées à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 7
+  },
+  {
+    "code": "71",
+    "intitule": "Production stockée (ou destockage)",
+    "classe": 7
+  },
+  {
+    "code": "713",
+    "intitule": "Variation des stocks (en-cours de production, produits)",
+    "classe": 7
+  },
+  {
+    "code": "7133",
+    "intitule": "Variations des en-cours de production de biens",
+    "classe": 7
+  },
+  {
+    "code": "7134",
+    "intitule": "Variation des en-cours de production de services",
+    "classe": 7
+  },
+  {
+    "code": "7135",
+    "intitule": "Variation des stocks de produits",
+    "classe": 7
+  },
+  {
+    "code": "72",
+    "intitule": "Production immobilisée",
+    "classe": 7
+  },
+  {
+    "code": "721",
+    "intitule": "Immobilisations incorporelles",
+    "classe": 7
+  },
+  {
+    "code": "722",
+    "intitule": "Immobilisations corporelles",
+    "classe": 7
+  },
+  {
+    "code": "728",
+    "intitule": "Production immobilisée liée à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 7
+  },
+  {
+    "code": "73",
+    "intitule": "Produits divers ordinaires",
+    "classe": 7
+  },
+  {
+    "code": "731",
+    "intitule": "Redevances pour concessions, brevets, licences, marques, procédés, droits et valeurs similaires",
+    "classe": 7
+  },
+  {
+    "code": "732",
+    "intitule": "Revenus des immeubles non affectés aux activités professionnelles",
+    "classe": 7
+  },
+  {
+    "code": "733",
+    "intitule": "Jetons de présence et rémunérations d'administrateurs, gérants",
+    "classe": 7
+  },
+  {
+    "code": "734",
+    "intitule": "Ristournes perçues des coopératives (provenant des excédents)",
+    "classe": 7
+  },
+  {
+    "code": "735",
+    "intitule": "Quotes-parts de résultat sur opérations faites en commun",
+    "classe": 7
+  },
+  {
+    "code": "736",
+    "intitule": "Produits nets sur cessions d'immobilisations et autres gains sur éléments non récurrents ou exceptionnels",
+    "classe": 7
+  },
+  {
+    "code": "739",
+    "intitule": "Quotes-parts des subventions d'investissement inscrites au résultat de l'exercice",
+    "classe": 7
+  },
+  {
+    "code": "74",
+    "intitule": "Subventions d'exploitation et d'équilibre",
+    "classe": 7
+  },
+  {
+    "code": "741",
+    "intitule": "Subventions d'exploitation",
+    "classe": 7
+  },
+  {
+    "code": "745",
+    "intitule": "Subventions d'équilibre",
+    "classe": 7
+  },
+  {
+    "code": "748",
+    "intitule": "Subventions liées à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 7
+  },
+  {
+    "code": "75",
+    "intitule": "Produits financiers",
+    "classe": 7
+  },
+  {
+    "code": "751",
+    "intitule": "Produits des participations",
+    "classe": 7
+  },
+  {
+    "code": "752",
+    "intitule": "Produits des autres immobilisations financières",
+    "classe": 7
+  },
+  {
+    "code": "753",
+    "intitule": "Revenus des autres créances",
+    "classe": 7
+  },
+  {
+    "code": "754",
+    "intitule": "Revenus des valeurs mobilières de placement",
+    "classe": 7
+  },
+  {
+    "code": "755",
+    "intitule": "Escomptes obtenus",
+    "classe": 7
+  },
+  {
+    "code": "756",
+    "intitule": "Gains de change",
+    "classe": 7
+  },
+  {
+    "code": "757",
+    "intitule": "Produits nets sur cessions de valeurs mobilières",
+    "classe": 7
+  },
+  {
+    "code": "758",
+    "intitule": "Produits financiers liés à une modification comptable à imputer au résultat de l'exercice ou à une activité abandonnée",
+    "classe": 7
+  },
+  {
+    "code": "77",
+    "intitule": "Gains extraordinaires",
+    "classe": 7
+  },
+  {
+    "code": "78",
+    "intitule": "Reprises sur amortissements et provisions",
+    "classe": 7
+  },
+  {
+    "code": "781",
+    "intitule": "Reprises sur amortissements et provisions (à inscrire dans les produits ordinaires)",
+    "classe": 7
+  },
+  {
+    "code": "7811",
+    "intitule": "Reprises sur amortissements des immobilisations incorporelles et corporelles",
+    "classe": 7
+  },
+  {
+    "code": "78111",
+    "intitule": "Immobilisations incorporelles",
+    "classe": 7
+  },
+  {
+    "code": "78112",
+    "intitule": "Immobilisations corporelles",
+    "classe": 7
+  },
+  {
+    "code": "7815",
+    "intitule": "Reprises sur provisions pour risques et charges d'exploitation",
+    "classe": 7
+  },
+  {
+    "code": "7816",
+    "intitule": "Reprises sur provisions pour dépréciation des immobilisations incorporelles et corporelles",
+    "classe": 7
+  },
+  {
+    "code": "78161",
+    "intitule": "Immobilisations incorporelles",
+    "classe": 7
+  },
+  {
+    "code": "78162",
+    "intitule": "Immobilisations corporelles",
+    "classe": 7
+  },
+  {
+    "code": "78173",
+    "intitule": "Stocks et en-cours",
+    "classe": 7
+  },
+  {
+    "code": "78174",
+    "intitule": "Créances",
+    "classe": 7
+  },
+  {
+    "code": "7818",
+    "intitule": "Reprises sur provisions liées à une modification comptable inscrite aux résultats ou à une activité abandonnée",
+    "classe": 7
+  },
+  {
+    "code": "786",
+    "intitule": "Reprises sur provisions (à inscrire dans les produits financiers)",
+    "classe": 7
+  },
+  {
+    "code": "7865",
+    "intitule": "Reprises sur provisions pour risque et charges financières",
+    "classe": 7
+  },
+  {
+    "code": "7866",
+    "intitule": "Reprises sur provisions pour dépréciation des éléments financiers",
+    "classe": 7
+  },
+  {
+    "code": "79",
+    "intitule": "Transferts de charges",
+    "classe": 7
+  }
+]
